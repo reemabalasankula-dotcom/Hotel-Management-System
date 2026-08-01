@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1785427222 source:d:\project\cpp-hotel-management-system\hotel-management-system\main.cpp
+	<iostream>
+	"Hotel.h"
+
+1785425763 d:\project\cpp-hotel-management-system\hotel-management-system\hotel.h
+	"Room.h"
+	"Customer.h"
+
+1785515064 d:\project\cpp-hotel-management-system\hotel-management-system\room.h
+	<string>
+
+1785599726 d:\project\cpp-hotel-management-system\hotel-management-system\customer.h
+	<string>
+
+1785599723 source:d:\project\cpp-hotel-management-system\hotel-management-system\customer.cpp
+	<iostream>
+	"Customer.h"
+
+1785599738 source:d:\project\cpp-hotel-management-system\hotel-management-system\room.cpp
+	"Room.h"
+
+1785427103 source:d:\project\cpp-hotel-management-system\hotel-management-system\hotel.cpp
+	<iostream>
+	<fstream>
+	"Hotel.h"
+	<fstream>
+
